@@ -1,7 +1,7 @@
 // ==========================================
 // 1. KONFIGURASI
 // ==========================================
-const GEMINI_API_KEY = "AQ.Ab8RN6K53HZivvx4A7h89pzKOkwzJa0NUb05SYqG9BTUSk1DBQ"; 
+const GEMINI_API_KEY = "AQ.Ab8RN6Lw_uKslP4xW2gzNpoahf-OjIOREnPFFPQ_WOFX5FCcGA"; 
 const MODEL = "gemini-1.5-flash"; // Model tercepat & gratis
 
 const chatArea = document.getElementById('chatArea');
