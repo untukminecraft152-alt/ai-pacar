@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <title>Chat AI Pacar</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Manifest untuk PWA (Biar bisa di-install ke HP) -->
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <!-- Header ala WhatsApp -->
+  <header class="wa-header">
+    <div class="avatar" id="avatar">👩</div>
+    <div class="contact-info">
+      <h2 id="contactName">Alya</h2>
+      <p id="contactStatus">Online</p>
+    </div>
+  </header>
+
+  <!-- Area Chat -->
+  <main class="chat-area" id="chatArea">
+    <!-- Pesan akan muncul di sini -->
+    <div class="date-divider">Hari Ini</div>
+  </main>
+
+  <!-- Input Area ala WhatsApp -->
+  <footer class="input-area">
+    <input type="text" id="chatInput" placeholder="Ketik pesan..." autocomplete="off" />
+    <button id="sendBtn">
+      <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+    </button>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
